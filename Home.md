@@ -81,5 +81,6 @@ Lorsqu'on lance le soa, il n'y a pas d'erreur apparente
 
 - Pour vérifier que le bug est résolu, on peut taper les commandes nslookup soa.woodytoys.lab et ping www.woodytoys.lab dans le terminal du client "direction"
 <img width="383" height="183" alt="image" src="https://github.com/user-attachments/assets/6d46db0f-4ff5-4dfe-a774-82ac46636a10" />
+
 - On voit ici que les ping fonctionnent et que le nslookup également, ce qui montre que le bug est résolu
 
