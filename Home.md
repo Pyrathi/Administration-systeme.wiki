@@ -20,6 +20,7 @@
 <img width="316" height="250" alt="image" src="https://github.com/user-attachments/assets/a9547615-decf-4c4b-973f-0a40e88a619d" />
 
 - Pour mettre en évidence le bug, ouvrir une console sur le client "direction" et effectuer la commande nslookup soa.woodytoys.lab : cela échoue
+- effectuer la commande ping www.woodytoys.lab : cela échoue également
 
 
 ## 2. Collecte des symptômes
