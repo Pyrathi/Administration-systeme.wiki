@@ -1,4 +1,4 @@
-# Troubleshooting DNS
+# Troubleshooting DNS - Situation 2
 
 - Auteur(s) : Carlier Néo  
 - Date : 24/11/25
