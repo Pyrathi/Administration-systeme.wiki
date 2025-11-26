@@ -25,7 +25,7 @@
 
 ## 2. Collecte des symptômes
 
-- Client(résolveur) :
+- Client(direction) :
   - utilisation de nslookup soa.woodytoys.lab
 résultat attendu : le resolveur parvient à contacter le serveur DNS
 résultat obtenu : le resolveur ne parvient pas à contacter le serveur DNS
