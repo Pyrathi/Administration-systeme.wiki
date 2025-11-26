@@ -27,28 +27,28 @@
 
 - Client(direction) :
   - utilisation de nslookup soa.woodytoys.lab
-résultat attendu : le resolveur parvient à contacter le serveur DNS
-résultat obtenu : le resolveur ne parvient pas à contacter le serveur DNS
+     - résultat attendu : le resolveur parvient à contacter le serveur DNS
+     - résultat obtenu : le resolveur ne parvient pas à contacter le serveur DNS
 <img width="307" height="74" alt="image" src="https://github.com/user-attachments/assets/05fb7f8f-7d7b-4966-bb39-96561c777aee" />
 
 
 - Serveur DNS (SOA) : 
   - utilisation de named -g
-résultat attendu : le service démarre avec succès
-résultat obtenu : le service a bien démarré avec succès
+     - résultat attendu : le service démarre avec succès
+     - résultat obtenu : le service a bien démarré avec succès
 <img width="401" height="55" alt="image" src="https://github.com/user-attachments/assets/45b21155-17a8-4a9c-bac0-73b79134973c" />
 
 - Serveur DHCP :
   - utilisation de dhcpd -d 
-résultat attendu : le service démarre avec succès
-résultat obtenu : le service a bien démarré avec succès
+     - résultat attendu : le service démarre avec succès
+     - résultat obtenu : le service a bien démarré avec succès
 <img width="392" height="249" alt="image" src="https://github.com/user-attachments/assets/9d3a33cb-0142-485d-8184-03e4b6608374" />
 
 
 - Serveur resolveur : 
   - utilisation de named -g
-résultat attendu : le service démarre avec succès
-résultat obtenu : le service a bien démarré avec succès mais ne parvient pas à atteindre soa.woodytoys.lab
+     - résultat attendu : le service démarre avec succès
+     - résultat obtenu : le service a bien démarré avec succès mais ne parvient pas à atteindre soa.woodytoys.lab
 <img width="379" height="261" alt="image" src="https://github.com/user-attachments/assets/dec7a90e-fe0e-4f8f-b6d8-8cfb931fc41b" />
 
 
