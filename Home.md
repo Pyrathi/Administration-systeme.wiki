@@ -13,7 +13,8 @@
     - Démarrer le logiciel GNS3 la VM fournie, en s'assurant que cette dernière dispose d'une connectivité Internet. 
     - Démarrer les deux postes clients et les deux serveurs.  
     - Sur le serveur DHCP : lancer la commande "dhcpd -d" dans le répertoire /etc/dhcp/. 
-    - Sur le serveur SOA: lancer la commande "named -g" dans le répertoire /etc/bind/.   
+    - Sur le serveur résolveur: lancer la commande "named -g" dans le répertoire /etc/bind/.   
+    - Sur le serveur SOA: lancer la commande "named -g" dans le répertoire /etc/bind/.
 
 - Voici le schéma représentant l'infrastructure analysée, avec son adressage IP : 
 <img width="316" height="250" alt="image" src="https://github.com/user-attachments/assets/a9547615-decf-4c4b-973f-0a40e88a619d" />
