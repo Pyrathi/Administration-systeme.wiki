@@ -21,17 +21,18 @@
 - Voici le schéma représentant l'infrastructure analysée, avec son adressage IP : 
 <img width="316" height="250" alt="image" src="https://github.com/user-attachments/assets/a9547615-decf-4c4b-973f-0a40e88a619d" />
 
-- Pour mettre en évidence le bug, ouvrir une console sur le client "direction" et effectuer la commande telnet mail.woodytoys.lab 25 et essayer d'envoyer un mail : cela échoue au niveau du destinataire
+- Pour mettre en évidence le bug, ouvrir une console sur le client "direction", se connecter sur l'utilisateur toto et effectuer la commande mutt.
+Il faut ensuite envoyé un mail à l'adresse tutu@woodytoys.lab: l'accès au destinataire est refusé
 
 
 
 ## 2. Collecte des symptômes
 
 - Client(direction) :
-  - utilisation de telnet mail.woodytoys.lab 25
+  - utilisation de mutt depuis l'utilisateur toto
      - résultat attendu : le mail s'envoie sans problêmes
      - résultat obtenu : impossible d'atteindre le destinataire
-<img width="664" height="258" alt="image" src="https://github.com/user-attachments/assets/ae0ba31e-ef1d-4714-aeaa-7af3bf12cef5" />
+<img width="840" height="1206" alt="image" src="https://github.com/user-attachments/assets/4b48bf8f-3d9c-4233-9973-8abed3611563" />
 
 
 - Serveur DNS (SOA) : 
@@ -91,6 +92,6 @@
 ## 4. Proposition de solution 
 - Pour réparer le bug, il suffit de modifier le réseau dans le fichier de configuration en remplaçant 182 par 192 afin que le réseau utilisé par les employés soit accepté.
 
-- Pour vérifier que le bug est résolu, on peut taper la commande telnet mail.woodytoys.lab 25 dans le terminal du client "direction" puis rédiger le mail, on voit que l'erreur présente précedement n'est plus là, ce qui montre que le problème a été résolu.
-<img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/5f9c81d8-6162-451c-967c-46b457d63f39" />
+- Pour vérifier que le bug est résolu, on peut retenter d'envoyer un mail à tutu@woodytoys.lab depuis l'utilisateur toto sur le poste direction : le mail est bel et bien envoyé
+<img width="144" height="64" alt="image" src="https://github.com/user-attachments/assets/44999560-837b-4635-8ff0-0cdd4a35d946" />
 
