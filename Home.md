@@ -1,5 +1,5 @@
 # Troubleshooting DNS - Situation 2
-
+- Date et lien de la première version : 24/11/25 - https://github.com/Pyrathi/Administration-systeme/wiki
 - Auteur(s) : Carlier Néo  
 - Date : 19/12/25
 - Usage des IAGs : 
