@@ -89,7 +89,7 @@
   
 
 ## 4. Proposition de solution 
-- Pour réparer le bug, il suffit d'ajouter l'ip physique du soa dans le listen-on de son fichier de configuration
+- Pour réparer le bug, il suffit de modifier le réseau dans le fichier de configuration en remplaçant 182 par 192 afin que le réseau utilisé par les employés soit accepté.
 
 - Pour vérifier que le bug est résolu, on peut taper la commande telnet mail.woodytoys.lab 25 dans le terminal du client "direction" puis rédiger le mail, on voit que l'erreur présente précedement n'est plus là, ce qui montre que le problème a été résolu.
 <img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/5f9c81d8-6162-451c-967c-46b457d63f39" />
