@@ -56,7 +56,9 @@
 - Serveur mail : 
      - résultat attendu : les 2 services démarrent avec succès
      - résultat attendu : les 2 services démarrent avec succès
-<img width="806" height="196" alt="image" src="https://github.com/user-attachments/assets/b4ed3d53-c4b3-47ad-a274-10fe7243e758" />
+<img width="816" height="136" alt="image" src="https://github.com/user-attachments/assets/50071675-6729-4370-8b8f-66d3bf81b793" />
+<img width="1030" height="210" alt="image" src="https://github.com/user-attachments/assets/096b07b4-0907-44a5-ace5-13ae0deeec46" />
+
 
 
 - Wireshark : 
@@ -65,8 +67,8 @@
 <img width="1592" height="56" alt="image" src="https://github.com/user-attachments/assets/8d2dd061-f538-4dce-b5d3-2603fbf1db5a" />
 
 - Netstat : 
- - résultat attendu : le Soa écoute bien sur la bonne adresse ip
- - résultat obtenu : le Soa écoute sur l'adresse ip voulu
+ - résultat attendu : le 2 serveur écoutent bien sur les adresses voulus
+ - résultat obtenu : le 2 serveur écoutent bien sur les adresses voulus
 <img width="992" height="248" alt="image" src="https://github.com/user-attachments/assets/10280c98-6f6e-400f-bff1-5078c708908f" />
 
 
@@ -75,10 +77,7 @@
 
 ## 3. Identification et description du problème 
 
-- Le bug est l'incapacité à joindre woodytoys.lab depuis le client "direction".
-Sur base des indices récolté, on peut voir que le bug vient du fait que le serveur "résolveur" ne parvient pas à atteindre soa.woodytoys.lab et ne peut donc pas répondre à la demande du client.
-Le service dhcp se lance sans encombre, lorsqu'on lance le résolveur, il se lance avec succès mais ne parvient pas à atteindre soa.woodytoys.lab, ce qui confirme que le problème se situe dans le soa.
-Lorsqu'on lance le soa, il n'y a pas d'erreur apparente
+- Le bug est l'incapacité de joindre un destinataire lors de l'envoi d'un mail
 
 - On peut donc formuler l'hypothèse que le problème se situe dans les fichiers de configuration du serveur "soa", il doit y avoir une erreur dans l'ip qu'utilise le résolveur  
 
@@ -96,7 +95,6 @@ Lorsqu'on lance le soa, il n'y a pas d'erreur apparente
 ## 4. Proposition de solution 
 - Pour réparer le bug, il suffit d'ajouter l'ip physique du soa dans le listen-on de son fichier de configuration
 
-- Pour vérifier que le bug est résolu, on peut taper les commandes nslookup soa.woodytoys.lab et ping www.woodytoys.lab dans le terminal du client "direction"
-<img width="383" height="183" alt="image" src="https://github.com/user-attachments/assets/6d46db0f-4ff5-4dfe-a774-82ac46636a10" />
+- Pour vérifier que le bug est résolu, on peut taper la commande telnet mail.woodytoys.lab 25 dans le terminal du client "direction" puis rédiger le mail, on voit que l'erreur présente précedement n'est plus là, ce qui montre que le problème a été résolu.
+<img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/5f9c81d8-6162-451c-967c-46b457d63f39" />
 
-- On voit ici que les ping fonctionnent et que le nslookup également, ce qui montre que le bug est résolu
