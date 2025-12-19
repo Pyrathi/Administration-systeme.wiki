@@ -52,6 +52,15 @@
      - résultat obtenu : le service a bien démarré avec succès mais ne parvient pas à atteindre soa.woodytoys.lab
 <img width="379" height="261" alt="image" src="https://github.com/user-attachments/assets/dec7a90e-fe0e-4f8f-b6d8-8cfb931fc41b" />
 
+- Wireshark : 
+ - résultat attendu : l'échange se fait sans problème
+ - résultat obtenu : il y a une erreur de type "Destination unreachable"
+<img width="1152" height="150" alt="image" src="https://github.com/user-attachments/assets/e0e5ff9a-731a-42dd-ac1f-ad0d137a2c66" />
+
+- Netstat : 
+ - résultat attendu : le Soa écoute bien sur la bonne adresse ip
+ - résultat obtenu : le Soa n'écoute pas sur l'adresse ip voulu
+<img width="1122" height="276" alt="image" src="https://github.com/user-attachments/assets/e95c999c-da53-435f-8aed-e6175ee797c6" />
 
 
 
