@@ -1,7 +1,7 @@
 # Troubleshooting DNS - Situation 2
 
 - Auteur(s) : Carlier Néo  
-- Date : 24/11/25
+- Date : 19/12/25
 - Usage des IAGs : 
 - Situation : 2
 
