@@ -77,11 +77,7 @@
 
 ## 3. Identification et description du problème 
 
-- Le bug est l'incapacité de joindre un destinataire lors de l'envoi d'un mail
-
-- On peut donc formuler l'hypothèse que le problème se situe dans les fichiers de configuration du serveur "soa", il doit y avoir une erreur dans l'ip qu'utilise le résolveur  
-
-
+- Le bug est l'incapacité de joindre un destinataire lors de l'envoi d'un mail à cause d'un access denied. On peut donc formuler l'hypothèse que le problème se situe dans le fichier de configuration du service postfix sur le serveur mail. L'erreur doit se trouver dans la partie contenant les réseaux accepté. Le réseaux sur lequel se situe le pc client ne doit pas être accepté
 
 
 - Après la formulation de l'hypothèse, on regarde dans les fichiers de configurations du serveur mail (/etc/postfix/main.cf):
